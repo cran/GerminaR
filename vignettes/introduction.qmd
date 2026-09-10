@@ -1,23 +1,25 @@
 ---
 title: "Seed germination process"
+description: > 
+  "Theory of seed germination process"
 author: "Flavio Lozano-Isla"
-output:
-  # bookdown::pdf_book:
-  #   keep_tex: true
-  bookdown::html_document2:
-    base_format: rmarkdown::html_vignette
-    toc: true
-    number_sections: false
-pkgdown:
-  as_is: true
-link-citations: true
-colorlinks: yes
-bibliography: [files/book.bib, files/pkgs.bib]
-csl: https://www.zotero.org/styles/apa
 vignette: >
-  %\VignetteIndexEntry{Seed germination process}
+  %\VignetteIndexEntry{germination}
   %\VignetteEncoding{UTF-8}
-  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEngine{quarto::html}
+bibliography:
+  - files/book.bib
+  - files/pkgs.bib
+csl: "https://www.zotero.org/styles/apa"
+link-citations: true
+colorlinks: true
+knitr:
+  opts_chunk: 
+    collapse: true
+    comment: '#>'
+    echo: false
+    warning: false
+    message: false
 editor_options: 
   chunk_output_type: console
 ---
@@ -62,7 +64,7 @@ The evaluation of the germination process is obtained of the count of the germin
 
 # Germination analysis
 
-After the data collection, the information can be processed using GerminaR by the [R console](https://germinar.inkaverse.com/articles/GerminaR) or using the [GerminaQuant](https://germinar.inkaverse.com/articles/GerminaR) app. 
+After the data collection, the information can be processed using GerminaR by the [R console](https://germinar.inkaverse.com/articles/GerminaR) or using the [GerminaQuant](https://germinar.inkaverse.com/articles/GerminaQuant) app. 
 
 # References {-}
 

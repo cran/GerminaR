@@ -1,6 +1,7 @@
 ## ----setup, include=FALSE-----------------------------------------------------
 source("https://raw.githubusercontent.com/Flavjack/inti/master/pkgdown/favicon/docs.r")
 
+
 ## ----echo=TRUE----------------------------------------------------------------
 # Install packages and dependencies
 
@@ -15,6 +16,7 @@ fb <- prosopis
 fb %>% 
    head(10) %>% 
    kable(caption = "Prosopis dataset")
+
 
 ## ----echo=TRUE----------------------------------------------------------------
 
@@ -33,6 +35,7 @@ gsm %>%
   head(10) %>% 
   mutate(across(where(is.numeric), ~round(., 2))) %>% 
   kable(caption = "Function ger_summary performe ten germination indices")
+
 
 
 ## ----echo=TRUE, fig.cap="Germination  experiment with *Prosopis juliflor* under different osmotic potentials and temperatures. Bar graph with germination percentage in a factorial analisys"----
@@ -74,6 +77,7 @@ grp <- mc_grp$table %>%
 
 grp
 
+
 ## ----echo=TRUE, fig.cap="Germination  experiment with *Prosopis juliflor* under different osmotic potentials and temperatures. Bar graph for mean germination time in a factorial analisys."----
 
 ## Mean Germination Time (MGT)
@@ -112,6 +116,7 @@ mgt <- mc_mgt$table %>%
 
 mgt
 
+
 ## ----echo=TRUE, fig.cap="Germination  experiment with *Prosopis juliflor* under different osmotic potentials and temperatures. Line graph from cumulative germination under different osmotic potentials."----
 
 # data frame with percentage or relative germination in time by NaCl
@@ -147,6 +152,7 @@ nacl <- git %>%
 nacl
 
 
+
 ## ----echo=TRUE, fig.cap="Germination  experiment with *Prosopis juliflor* under different osmotic potentials and temperatures. Line graph from cumulative germination under different temperatures."----
 
 # data frame with percentage or relative germination in time by temperature
@@ -179,6 +185,7 @@ temp <- git %>%
         ) 
 temp
 
+
 ## ----echo=TRUE----------------------------------------------------------------
 
 library(ggplot2)
@@ -205,6 +212,7 @@ ggplot <- git %>%
   scale_x_continuous(n.breaks = 10, limits = c(0, 11)) 
 
 ggplot
+
 
 ## ----references---------------------------------------------------------------
 if(!file.exists("files/pkgs.bib")){write_bib(c(.packages()),'files/pkgs.bib')}
