@@ -25,7 +25,7 @@ editor_options:
 ---
 
 ```{r setup, include=FALSE}
-source("https://raw.githubusercontent.com/Flavjack/inti/master/pkgdown/favicon/docs.r")
+source("https://raw.githubusercontent.com/flozanoisla/inti/master/pkgdown/favicon/docs.r")
 ```
 
 **GerminaQuant for R** allows make the calculations for germination indices incredibly easy in an interactive web applications build in R [@R-base], based in `GerminaR` [@R-GerminaR] and `Shiny` R package [@R-shiny]. GerminaQuant app is reactive!. Outputs change instantly as users modify inputs. The principal features of the application allows to calculate the main germination indices, statistical analysis and easy way to plot the results.
@@ -41,7 +41,7 @@ source("https://raw.githubusercontent.com/Flavjack/inti/master/pkgdown/favicon/d
 
 <div style="display:inline-block; width:48%">
 <p style="text-align:center">
-<a target="_blank" href="https://inkaverse.shinyapps.io/germinaquant/"><img src="http://flavjack.github.io/GerminaR/img/GerminaQuant.png" style="height:80px" title="GerminaQuant" alt="GerminaQuant for R"></a>
+<a target="_blank" href="https://inkaverse-germinaquant.share.connect.posit.cloud/"><img src="http://flozanoisla.github.io/GerminaR/img/GerminaQuant.png" style="height:80px" title="GerminaQuant" alt="GerminaQuant for R"></a>
 <span style="display:block;"><small>GerminaQuant</small></span>
 </p></div>
 
@@ -65,7 +65,7 @@ table %>%
 
 ## Fieldbook
 
-When you have your fieldbook, you can access to the app [GerminaQuant for R](https://inkaverse.shinyapps.io/germinaquant/) and go "Fieldbook" tab.
+When you have your fieldbook, you can access to the app [GerminaQuant for R](https://inkaverse-germinaquant.share.connect.posit.cloud/) and go "Fieldbook" tab.
 
 ```{r impdt, out.width='100%', fig.cap= "Fieldbook interface for import your data", fig.align='center'}
 knitr::include_graphics('files/impdt.png')

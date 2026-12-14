@@ -4,7 +4,14 @@
 \alias{ger_intime}
 \title{Cumulative sum of germination by period of time for line graphic}
 \usage{
-ger_intime(Factor, SeedN, evalName, method = "percentage", data)
+ger_intime(
+  Factor,
+  SeedN,
+  evalName,
+  method = "percentage",
+  cumulative = FALSE,
+  data
+)
 }
 \arguments{
 \item{Factor}{Factor which will be graph in time}
@@ -14,6 +21,9 @@ ger_intime(Factor, SeedN, evalName, method = "percentage", data)
 \item{evalName}{Prefix of the evaluation variable}
 
 \item{method}{Type of cumulative germination. "percentage" or "relative"}
+
+\item{cumulative}{Type of data collection: \code{FALSE} if the evaluations are
+counts per period, \code{TRUE} if they are already cumulative counts.}
 
 \item{data}{Data with the germination evaluation process}
 }

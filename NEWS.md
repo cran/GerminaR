@@ -1,3 +1,9 @@
+# GerminaR 2.1.8
+
+- `ger_intime()` gains a `cumulative` argument for data recorded as cumulative counts; GerminaQuant passes it from the "Cumulative" option. Previously cumulative data were summed again and germination could exceed 100%.
+
+- Fix `ger_VGT()`: evaluation times are now taken from the column names (as in `ger_MGT()`) instead of a sequence starting at 0. Previously, when evaluations did not start at day 0 or were not consecutive, the variance was overestimated, and so were `ger_SDG()` and `ger_CVG()`. Reported by Carlos Alfredo Salas-Macías.
+
 # GerminaR 2.1.7
 
 

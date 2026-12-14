@@ -1,8 +1,8 @@
 # -------------------------------------------------------------------------
 # GerminaR-----------------------------------------------------------------
 # -------------------------------------------------------------------------
-#> open https://flavjack.github.io/GerminaR/
-#> open https://inkaverse.shinyapps.io/germinaquant/
+#> open https://flozanoisla.github.io/GerminaR/
+#> open https://inkaverse-germinaquant.share.connect.posit.cloud/
 #> author .: Flavio Lozano-Isla (lozanoisla.com)
 #> date .: 2024-10-18
 # -------------------------------------------------------------------------
@@ -11,7 +11,7 @@
 # packages ----------------------------------------------------------------
 # -------------------------------------------------------------------------
 
-#> devtools::install_github("flavjack/GerminaR")
+#> devtools::install_github("flozanoisla/GerminaR")
 
 source("msgs.R")
 suppressPackageStartupMessages({source("pkgs.R")})
@@ -23,7 +23,7 @@ shinyUI(dashboardPage(skin = "green",
 
     dashboardHeader(title = "GerminaQuant • app",
                     
-                    tags$li(class="dropdown", tags$a(href="https://github.com/sponsors/flavjack", icon("heart"), target="_blank")), 
+                    tags$li(class="dropdown", tags$a(href="https://github.com/sponsors/flozanoisla", icon("heart"), target="_blank")), 
                     tags$li(class="dropdown", tags$a(href="https://germinar.inkaverse.com/news/" , paste("GerminaR", packageVersion('GerminaR')), target="_blank"))
                     
                     ),
@@ -52,14 +52,14 @@ shinyUI(dashboardPage(skin = "green",
       ),
       
       tags$head(includeHTML(("www/analytics.html"))),
-      tags$head(tags$link(rel="shortcut icon", href="https://flavjack.github.io/GerminaR/reference/figures/logo.png")),
+      tags$head(tags$link(rel="shortcut icon", href="https://flozanoisla.github.io/GerminaR/reference/figures/logo.png")),
 
       meta() %>%
         meta_social(
           title = "GerminaR",
           description = "Indices and Graphics for Assess Seed Germination Process",
-          url = "https://inkaverse.shinyapps.io/germinaquant/",
-          image = "https://flavjack.github.io/GerminaR/reference/figures/logo.png",
+          url = "https://inkaverse-germinaquant.share.connect.posit.cloud/",
+          image = "https://flozanoisla.github.io/GerminaR/reference/figures/logo.png",
           image_alt = "GerminaR"
         ), 
 
@@ -98,7 +98,7 @@ shinyUI(dashboardPage(skin = "green",
 
                   <div style="display:inline-block; width:48%">
                   <p style="text-align:center">
-                  <a target="_blank" href="https://flavjack.github.io/GerminaR/"><img src="https://pkgdown.r-lib.org/reference/figures/logo.png" style="height:75px" title="GerminaR" alt="GerminaR"></a> 
+                  <a target="_blank" href="https://flozanoisla.github.io/GerminaR/"><img src="https://pkgdown.r-lib.org/reference/figures/logo.png" style="height:75px" title="GerminaR" alt="GerminaR"></a> 
                   <span style="display:block;"><small>GerminaR</small></span>
                   </p></div>
                   
@@ -160,19 +160,19 @@ shinyUI(dashboardPage(skin = "green",
 
                       <div style="display:inline-block; width:32%">
                       <p style="text-align:center">
-                      <a target="_blank" href="https://github.com/Flavjack/GerminaR"><img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" style="height:95px" title="Github" alt="Github"></a>
+                      <a target="_blank" href="https://github.com/flozanoisla/GerminaR"><img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" style="height:95px" title="Github" alt="Github"></a>
                       <span style="display:block;"><small>Github</small></span>
                       </p></div>
                       
                       <div style="display:inline-block; width:32%">
                       <p style="text-align:center">
-                      <a target="_blank" href="https://doi.org/10.32614/CRAN.package.GerminaR"><img src="https://flavjack.github.io/GerminaR/reference/figures/logo.png" style="height:80px" title="R cran" alt="GerminaR"></a> 
+                      <a target="_blank" href="https://doi.org/10.32614/CRAN.package.GerminaR"><img src="https://flozanoisla.github.io/GerminaR/reference/figures/logo.png" style="height:80px" title="R cran" alt="GerminaR"></a> 
                       <span style="display:block;"><small>CRAN</small></span>
                       </p></div>
                   
                       <div style="display:inline-block; width:32%">
                       <p style="text-align:center">
-                      <a target="_blank" href="https://inkaverse.shinyapps.io/germinaquant/"><img src="https://flavjack.github.io/GerminaR/img/GerminaQuant.png" style="height:80px" title="GerminaQuant" alt="GerminaQuant for R"></a>
+                      <a target="_blank" href="https://inkaverse-germinaquant.share.connect.posit.cloud/"><img src="https://flozanoisla.github.io/GerminaR/img/GerminaQuant.png" style="height:80px" title="GerminaQuant" alt="GerminaQuant for R"></a>
                       <span style="display:block;"><small>GerminaQuant</small></span>
                       </p></div>
                       

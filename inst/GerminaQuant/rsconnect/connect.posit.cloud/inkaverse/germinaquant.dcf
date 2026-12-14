@@ -1,0 +1,13 @@
+name: germinaquant
+title: GerminaQuant
+username: inkaverse
+account: inkaverse
+server: connect.posit.cloud
+hostUrl: https://api.connect.posit.cloud/v1
+appId: 01a2718c-0bb9-40ae-edfe-dfc0e03aacdd
+appGuid:
+bundleId:
+url: https://connect.posit.cloud/inkaverse/content/01a2718c-0bb9-40ae-edfe-dfc0e03aacdd
+version: 1
+asMultiple: FALSE
+asStatic: FALSE

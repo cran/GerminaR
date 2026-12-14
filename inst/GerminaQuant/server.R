@@ -1,8 +1,8 @@
 # -------------------------------------------------------------------------
 # GerminaR-----------------------------------------------------------------
 # -------------------------------------------------------------------------
-#> open https://flavjack.github.io/GerminaR/
-#> open https://inkaverse.shinyapps.io/germinaquant/
+#> open https://flozanoisla.github.io/GerminaR/
+#> open https://inkaverse-germinaquant.share.connect.posit.cloud/
 #> author .: Flavio Lozano-Isla (lozanoisla.com)
 #> date .: 2021-10-10
 # -------------------------------------------------------------------------
@@ -11,7 +11,7 @@
 # packages ----------------------------------------------------------------
 # -------------------------------------------------------------------------
 
-#> devtools::install_github("flavjack/GerminaR")
+#> devtools::install_github("flozanoisla/GerminaR")
 
 suppressPackageStartupMessages({source("pkgs.R")})
 
@@ -475,6 +475,17 @@ gnt <- reactive({
   else if (input$summary_by ==''){ return(NULL) }
   
   else {
+    
+    # cumulative counts (FieldBook option) -> counts per period
+    
+    if (isTRUE(input$ger_counttype == "yes")) {
+      
+      evn <- inFile %>% select(starts_with(input$evalName)) %>% names()
+      evm <- sapply(inFile[evn], as.numeric)
+      evm <- matrix(evm, ncol = length(evn))
+      inFile[evn] <- cbind(evm[, 1], evm[, -1, drop = FALSE] - evm[, -ncol(evm), drop = FALSE])
+      
+    }
     
     ts <- ger_intime(Factor = input$summary_by
                , SeedN = input$SeedN

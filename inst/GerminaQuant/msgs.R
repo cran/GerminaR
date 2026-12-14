@@ -1,8 +1,8 @@
 # -------------------------------------------------------------------------
 # GerminaR-----------------------------------------------------------------
 # -------------------------------------------------------------------------
-#> open https://flavjack.github.io/GerminaR/
-#> open https://inkaverse.shinyapps.io/germinaquant/
+#> open https://flozanoisla.github.io/GerminaR/
+#> open https://inkaverse-germinaquant.share.connect.posit.cloud/
 #> author .: Flavio Lozano-Isla (lozanoisla.com)
 #> date .: 2020-04-28
 # -------------------------------------------------------------------------
@@ -42,11 +42,11 @@ message(
   , textcolor("List of dependencies:")
   , "\n"
   , textcolor("> ")
-  , textcolor("https://github.com/Flavjack/GerminaR/blob/master/inst/GerminaQuant/pkgs.R", "blue")
+  , textcolor("https://github.com/flozanoisla/GerminaR/blob/master/inst/GerminaQuant/pkgs.R", "blue")
   , "\n\n"
   , textcolor("- ")
   , textcolor("More info: ")
-  , textcolor("https://flavjack.github.io/GerminaR/", "blue")
+  , textcolor("https://flozanoisla.github.io/GerminaR/", "blue")
   , "\n"
   , end
 )

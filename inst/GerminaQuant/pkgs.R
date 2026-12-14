@@ -1,8 +1,8 @@
 # -------------------------------------------------------------------------
 # GerminaR-----------------------------------------------------------------
 # -------------------------------------------------------------------------
-#> open https://flavjack.github.io/GerminaR/
-#> open https://inkaverse.shinyapps.io/germinaquant/
+#> open https://flozanoisla.github.io/GerminaR/
+#> open https://inkaverse-germinaquant.share.connect.posit.cloud/
 #> author .: Flavio Lozano-Isla (lozanoisla.com)
 #> date .: 2020-04-28
 # -------------------------------------------------------------------------

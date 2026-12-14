@@ -255,7 +255,8 @@ ger_VGT <- function(evalName, data){
   grs <- ger_GRS(evalName, data)
   mgt <- ger_MGT(evalName, data)
   evd <- data %>% select(starts_with(evalName))
-  day <- 0:(ncol(evd)-1)
+  evcn <- colnames(evd)
+  day <- as.numeric(gsub("\\D", "", evcn)) # same time scale as ger_MGT
   dym <- rep_row(day,nrow(evd)) # Matrix for product of matrix
   tmp <- evd * (dym-mgt)^2
   cal <- apply(tmp, 1, sum, na.rm = TRUE)

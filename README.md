@@ -7,7 +7,7 @@
 [![CRAN
 status](https://img.shields.io/cran/v/GerminaR.svg)](https://CRAN.R-project.org/package=GerminaR)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17417782.svg)](https://doi.org/10.5281/zenodo.17417782)
-[![R-CMD-check](https://github.com/flavjack/GerminaR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/flavjack/GerminaR/actions/workflows/R-CMD-check.yaml)
+[![R-CMD-check](https://github.com/flozanoisla/GerminaR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/flozanoisla/GerminaR/actions/workflows/R-CMD-check.yaml)
 [![CRAN RStudio mirror
 downloads](https://cranlogs.r-pkg.org/badges/grand-total/GerminaR?color=green.png)](https://r-pkg.org/pkg/GerminaR)
 <!-- badges: end -->
@@ -26,12 +26,12 @@ install.packages("GerminaR")
 ```
 
 And the development version from
-[GitHub](https://github.com/flavjack/GerminaR) with:
+[GitHub](https://github.com/flozanoisla/GerminaR) with:
 
 ``` r
 if (!require("remotes"))
   install.packages("remotes")
-remotes::install_github("Flavjack/GerminaR")
+remotes::install_github("flozanoisla/GerminaR")
 ```
 
 ## GerminaQuant app
@@ -49,7 +49,7 @@ GerminaR::GerminaQuant(dependencies = TRUE)
 
 After install the package and the app dependencies you can access to the
 app through the Addins list in Rstudio, or in the following link in the
-internet <https://inkaverse.shinyapps.io/germinaquant/>
+internet <https://inkaverse-germinaquant.share.connect.posit.cloud/>
 
 ## Citation
 

@@ -6,6 +6,8 @@
 #' @param SeedN Name of the column with the seed numbers
 #' @param evalName Prefix of the evaluation variable
 #' @param method Type of cumulative germination. "percentage" or "relative" 
+#' @param cumulative Type of data collection: `FALSE` if the evaluations are
+#'   counts per period, `TRUE` if they are already cumulative counts.
 #' @param data Data with the germination evaluation process
 #' @return Data frame with the germination by period
 #' @importFrom stats sd
@@ -41,6 +43,7 @@ ger_intime <- function(Factor
                        , SeedN
                        , evalName
                        , method = "percentage"
+                       , cumulative = FALSE
                        , data
                        ){
     
@@ -51,13 +54,27 @@ ger_intime <- function(Factor
    method <- match.arg(method, c("percentage", "relative"))
 
    evf <- data %>% select(!starts_with({{evalName}})) 
-   evd <- data %>% select(starts_with({{evalName}}))
-   sdn <- data[, SeedN]
+   evd <- data %>% 
+     select(starts_with({{evalName}})) %>% 
+     mutate(across(everything(), ~ as.numeric(.)))
+   sdn <- as.numeric(data[[SeedN]])
+   
+   if (isTRUE(cumulative)) {
+     
+     # cumulative counts -> counts per period
+     evm <- as.matrix(evd)
+     evd[] <- cbind(evm[, 1], evm[, -1, drop = FALSE] - evm[, -ncol(evm), drop = FALSE])
+     
+   }
+   
+   if (any(evd < 0, na.rm = TRUE)) {
+     warning("Negative values in the germination count. Please check your data")
+   }
    
 # Cumulative --------------------------------------------------------------
 # -------------------------------------------------------------------------
    
-   grs <- ger_GRS(evalName, data)
+   grs <- rowSums(evd, na.rm = TRUE)
    cal <- apply(cbind(evd), 1, cumsum )
    
    if (method == "percentage") {
@@ -82,7 +99,7 @@ ger_intime <- function(Factor
                   , values_drop_na = TRUE
                   ) %>% 
       group_by(.data[[Factor]], evaluation) %>% 
-      summarise(mean = mean(germination, rm.na = TRUE)
+      summarise(mean = mean(germination, na.rm = TRUE)
                , r = dplyr::n()
                , std = sd(germination)
                , min = min(germination)
